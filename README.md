@@ -28,8 +28,6 @@ I'm a programmer focused on **Python** and **backend development**, currently gr
 
 ## What I'm working on
 
-## What I'm working on
-
 - Building practical projects in Python and backend development
 - Strengthening my fundamentals: algorithms, data structures, and databases
 - Sharing what I learn on [LinkedIn](https://www.linkedin.com/in/rami-bitar-16479936b/)

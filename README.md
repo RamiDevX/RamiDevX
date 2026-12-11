@@ -50,7 +50,7 @@ I'm a programmer focused on **Python** and **backend development**, currently gr
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=header" width="100%" />
 
 <div align="center">
 

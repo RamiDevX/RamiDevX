@@ -50,17 +50,10 @@ I'm a programmer focused on **Python** and **backend development**, currently gr
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
-## 📊 GitHub stats
-
-<div align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=RamiDevX&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RamiDevX&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</div>
-
 ---
 
 <div align="center">
 
-💬 Always happy to connect with fellow developers. Thanks for stopping by!
+Always happy to connect with fellow developers. Thanks for stopping by!
 
 </div>

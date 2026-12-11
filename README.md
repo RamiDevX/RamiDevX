@@ -11,9 +11,9 @@
 </a>
 
 <p>
-   <a href="https://linktr.ee/ramibitar.connect"><img src="https://img.shields.io/badge/Linktree-000000?style=for-the-badge&logo=linktree&logoColor=white" alt="Linktree" /></a>
+  <a href="https://linktr.ee/ramibitar.connect"><img src="https://img.shields.io/badge/Linktree-000000?style=for-the-badge&logo=linktree&logoColor=white" alt="Linktree" /></a>
   <a href="https://www.linkedin.com/in/rami-bitar-16479936b/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://t.me/rvz9q"><img src="https://img.shields.io/badge/Telegram-000000?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="https://t.me/rvz7q"><img src="https://img.shields.io/badge/Telegram-000000?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
   <a href="https://www.instagram.com/rvz7q/"><img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="mailto:ramibitar.connect@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
@@ -28,7 +28,9 @@ I'm a programmer focused on **Python** and **backend development**, currently gr
 
 ## What I'm working on
 
-- A bilingual (Arabic / English) personal website with its own content management dashboard
+## What I'm working on
+
+- Building practical projects in Python and backend development
 - Strengthening my fundamentals: algorithms, data structures, and databases
 - Sharing what I learn on [LinkedIn](https://www.linkedin.com/in/rami-bitar-16479936b/)
 

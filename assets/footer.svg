@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="50" viewBox="0 0 900 50" role="img" aria-label="Thanks for stopping by.">
-  <defs><clipPath id="t"><rect x="324" y="0" width="0" height="50">
-    <animate attributeName="width" values="0;11;22;33;44;55;66;77;88;99;110;121;132;143;154;165;176;187;198;209;220;231;242;253" begin="0.3s" dur="1.38s" fill="freeze" calcMode="discrete"/></rect></clipPath></defs>
-  <g clip-path="url(#t)"><text x="324" y="30" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="18" fill="#fff" textLength="253" lengthAdjust="spacing">Thanks for stopping by.</text></g>
-  <rect x="324" y="14" width="9" height="22" fill="#fff">
-    <animate attributeName="x" values="324;335;346;357;368;379;390;401;412;423;434;445;456;467;478;489;500;511;522;533;544;555;566;577" begin="0.3s" dur="1.38s" fill="freeze" calcMode="discrete"/>
-    <animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" dur="1s" begin="1.68s" repeatCount="indefinite"/>
-  </rect>
-</svg>

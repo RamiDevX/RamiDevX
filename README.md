@@ -24,7 +24,7 @@
 
 ## About me
 
-I'm a programmer focused on **Python** and **backend development**, currently growing my skills in **C++**. I learn by building practical projects, documenting the journey, and improving one step at a time.
+I'm aBackend Developer focused on **Python** and **backend development**, currently growing my skills in **C++**. I learn by building practical projects, documenting the journey, and improving one step at a time.
 
 ## What I'm working on
 

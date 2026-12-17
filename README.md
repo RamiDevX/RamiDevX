@@ -4,9 +4,9 @@
 
 <a href="https://github.com/RamiDevX">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?lines=Aspiring+Software+Developer;Python+%26+Backend+Development;Building+real+projects%2C+one+step+at+a+time&font=Fira+Code&center=true&width=600&height=45&color=FFFFFF&vCenter=true&pause=1000&size=20" />
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com/?lines=Aspiring+Software+Developer;Python+%26+Backend+Development;Building+real+projects%2C+one+step+at+a+time&font=Fira+Code&center=true&width=600&height=45&color=000000&vCenter=true&pause=1000&size=20" />
-    <img src="https://readme-typing-svg.demolab.com/?lines=Aspiring+Software+Developer;Python+%26+Backend+Development;Building+real+projects%2C+one+step+at+a+time&font=Fira+Code&center=true&width=600&height=45&color=FFFFFF&vCenter=true&pause=1000&size=20" alt="Aspiring software developer | Python and backend development" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?lines=Software+Developer;Python+%26+Backend+Development;Building+real+projects%2C+one+step+at+a+time&font=Fira+Code&center=true&width=600&height=45&color=FFFFFF&vCenter=true&pause=1000&size=20" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com/?lines=Software+Developer;Python+%26+Backend+Development;Building+real+projects%2C+one+step+at+a+time&font=Fira+Code&center=true&width=600&height=45&color=000000&vCenter=true&pause=1000&size=20" />
+    <img src="https://readme-typing-svg.demolab.com/?lines=Software+Developer;Python+%26+Backend+Development;Building+real+projects%2C+one+step+at+a+time&font=Fira+Code&center=true&width=600&height=45&color=FFFFFF&vCenter=true&pause=1000&size=20" alt="software developer | Python and backend development" />
   </picture>
 </a>
 
@@ -24,7 +24,7 @@
 
 ## About me
 
-I'm a programmer focused on **Python** and **backend development**, currently growing my skills in **C++**. I learn by building practical projects, documenting the journey, and improving one step at a time.
+I'm a Backend Developer focused on **Python** and **backend development**, currently growing my skills in **C++**. I learn by building practical projects, documenting the journey, and improving one step at a time.
 
 ## What I'm working on
 

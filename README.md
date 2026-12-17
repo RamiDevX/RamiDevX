@@ -3,10 +3,17 @@
 
 # Hi, I'm Rami Bitar
 
-<p align="center">
-  <a href="https://github.com/RamiDevX">
-    <img src="https://readme-typing-svg.demolab.com/?lines=Backend+Developer;Python+%26+Backend+Development;Building+real+projects%2C+one+step+at+a+time&font=Fira+Code&center=true&width=600&height=45&color=FF5733&vCenter=true&pause=1000&size=20" alt="Backend Developer" />
-  </a>
+<a href="https://github.com/RamiDevX">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://readme-typing-svg.demolab.com/?lines=Backend+Developer;Python+%26+Backend+Development;Building+real+projects%2C+one+step+at+a+time&font=Fira+Code&center=true&width=600&height=45&color=00C2FF&vCenter=true&pause=1000&size=20" />
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://readme-typing-svg.demolab.com/?lines=Backend+Developer;Python+%26+Backend+Development;Building+real+projects%2C+one+step+at+a+time&font=Fira+Code&center=true&width=600&height=45&color=0077FF&vCenter=true&pause=1000&size=20" />
+    <img
+      src="https://readme-typing-svg.demolab.com/?lines=Backend+Developer;Python+%26+Backend+Development;Building+real+projects%2C+one+step+at+a+time&font=Fira+Code&center=true&width=600&height=45&color=00C2FF&vCenter=true&pause=1000&size=20"
+      alt="Backend Developer | Python & Backend Development" />
+  </picture>
+</a>
 </p>
 </a>
 

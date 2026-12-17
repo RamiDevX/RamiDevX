@@ -1,4 +1,4 @@
-<img width="2048" height="768" alt="photo_2026-12-17_17-43-54" src="https://github.com/user-attachments/assets/24c1d7af-e4cc-4928-b29b-c0e595a34f45" />
+<img width="1500" height="768" alt="photo_2026-12-17_17-43-54" src="https://github.com/user-attachments/assets/24c1d7af-e4cc-4928-b29b-c0e595a34f45" />
 <div align="center">
 
 # Hi, I'm Rami Bitar

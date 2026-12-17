@@ -4,7 +4,7 @@
 
 <a href="https://github.com/RamiDevX">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?lines=Programmer;Python+%26+Backend+Development;Building+real+projects%2C+one+step+at+a+time&font=Fira+Code&center=true&width=600&height=45&color=FFFFFF&vCenter=true&pause=1000&size=20" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?lines=Backend Developer;Python+%26+Backend+Development;Building+real+projects%2C+one+step+at+a+time&font=Fira+Code&center=true&width=600&height=45&color=FFFFFF&vCenter=true&pause=1000&size=20" />
     <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com/?lines=Programmer;Python+%26+Backend+Development;Building+real+projects%2C+one+step+at+a+time&font=Fira+Code&center=true&width=600&height=45&color=000000&vCenter=true&pause=1000&size=20" />
     <img src="https://readme-typing-svg.demolab.com/?lines=Programmer;Python+%26+Backend+Development;Building+real+projects%2C+one+step+at+a+time&font=Fira+Code&center=true&width=600&height=45&color=FFFFFF&vCenter=true&pause=1000&size=20" alt="Programmer | Python and backend development" />
   </picture>
@@ -24,7 +24,7 @@
 
 ## About me
 
-I'm aBackend Developer focused on **Python** and **backend development**, currently growing my skills in **C++**. I learn by building practical projects, documenting the journey, and improving one step at a time.
+I'm a Backend Developer focused on **Python** and **backend development**, currently growing my skills in **C++**. I learn by building practical projects, documenting the journey, and improving one step at a time.
 
 ## What I'm working on
 
